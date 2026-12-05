@@ -5,7 +5,7 @@
 window.A8DJ = {
   repo: "Komar-Developer/Audio8-DJ-web",
   bizum: "",
-  appleSilicon: false,
+  appleSilicon: true,
   owner: "Adelio Falcó Martí",
   email: "aigod.pro2026@gmail.com",
   updated: "20/11/2026"
